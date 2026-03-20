@@ -1,0 +1,10 @@
+body {
+  font-family: Georgia;
+  text-align: center;
+}
+
+.food {
+  border: 1px solid #ddd;
+  padding: 10px;
+  margin: 10px;
+}
